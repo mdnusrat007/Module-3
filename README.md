@@ -1,8 +1,8 @@
-#Book Catalog API
+# Book Catalog API
 A RESTful API for managing a book catalog with JWT-based authentication.
 
 
-#Features
+# Features
 
 User registration and authentication
 JWT token-based authorization
@@ -12,7 +12,7 @@ Secure password hashing
 Input validation
 Error handling
 
-#Tech Stack
+# Tech Stack
 
 Runtime: Node.js
 Framework: Express.js
@@ -22,27 +22,25 @@ Password Hashing: bcryptjs
 Environment Variables: dotenv
 
  
-#Installation
+# Installation
 
-Clone the repository
+# Clone the repository
 
-bashgit clone <your-repo-url>
+git clone <your-repo-url>
 cd book-catalog-api
 
-#Install dependencies
+# Install dependencies
+npm install
 
-bashnpm install
-
-Create .env file
-
-bashMONGO_URI=your_mongodb_connection_string
+# Create .env file
+MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 PORT=5000
 NODE_ENV=development
 
 #Run the application
 
-bash# Development mode with nodemon
+# Development mode with nodemon
 npm run dev
 
 # Production mode
